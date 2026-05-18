@@ -8,7 +8,7 @@ Built for UGMFGT-15-1 Programming for Engineers | UWE Bristol | 2025–26
 
 ## GitHub Repository
 
-https://github.com/YOUR_USERNAME/Programming-For-Engineers-Project
+https://github.com/monty03williams-dot/Programming-For-Engineers-Project.git
 
 > Replace the link above with your actual GitHub repository URL before submitting.
 
